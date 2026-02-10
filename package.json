@@ -40,7 +40,7 @@
     "@midnight-ntwrk/wallet-sdk-address-format": "file:./midnight-ntwrk-wallet-sdk-address-format-3.0.0-beta.9.tgz",
     "@midnight-ntwrk/wallet-sdk-facade": "file:./midnight-ntwrk-wallet-sdk-facade-1.0.0-beta.12.tgz",
     "@midnight-ntwrk/wallet-sdk-hd": "file:./midnight-ntwrk-wallet-sdk-hd-3.0.0-beta.7.tgz",
-    "axios": "^1.13.2",
+    "axios": "^1.13.5",
     "buffer": "^6.0.3",
     "fp-ts": "^2.16.11",
     "pino": "^10.1.0",
